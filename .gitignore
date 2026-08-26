@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Runtime-generated / sensitive data — never commit real user data or keys
+db/*.json
+keys/*.key
+logs/*.txt
+
+# Keep folder structure
+!db/.gitkeep
+!keys/.gitkeep
+!logs/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
